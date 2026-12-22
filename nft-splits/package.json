@@ -10,7 +10,7 @@
   "license": "CC0-1.0",
   "dependencies": {
     "@types/node": "^26.6.6",
-    "ethers": "^6.16.0",
+    "ethers": "^6.18.0",
     "typescript": "^7.0.2"
   },
   "devDependencies": {
